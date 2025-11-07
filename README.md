@@ -1,6 +1,6 @@
-# Simple Calendar
+# 普通のカレンダー (Normal Calendar)
 
-シンプルな月次カレンダーアプリケーションです。日本の祝日、土曜日、日曜日を色分けして表示します。
+普通の月次カレンダーアプリケーションです。日本の祝日、土曜日、日曜日を色分けして表示します。
 
 ## 機能
 
@@ -72,7 +72,7 @@ npm run build
 5. ビルド設定を以下のように入力：
    - **Build command**: `npm run build`
    - **Build output directory**: `dist`
-   - **Root directory**: `acme/simple-calendar` (モノレポの場合)
+   - **Root directory**: `acme/normal-calendar` (モノレポの場合)
 6. "Save and Deploy" をクリック
 
 ### 方法2: Wranglerを使用（CLI）
@@ -97,6 +97,8 @@ wrangler pages deploy dist
 │   ├── components/          # Reactコンポーネント
 │   │   ├── Calendar.tsx     # 単一カレンダーコンポーネント
 │   │   ├── CalendarGrid.tsx # グリッドレイアウト
+│   │   ├── Header.tsx       # ヘッダー
+│   │   ├── Footer.tsx       # フッター
 │   │   └── OptionsForm.tsx  # ユーザーオプションフォーム
 │   ├── lib/                 # ロジック・ユーティリティ
 │   │   ├── calendar.ts      # カレンダー計算ロジック
